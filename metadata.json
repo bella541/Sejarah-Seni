@@ -1,0 +1,7 @@
+{
+  "name": "Artesia: Ilmu Seni & Budaya",
+  "description": "Sebuah platform edukasi seni budaya global yang menyajikan sejarah seni dari berbagai negara dan studio gambar interaktif dengan bantuan AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
